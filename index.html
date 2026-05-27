@@ -84,7 +84,7 @@
           lista: [
             "Get-ChildItem -Path . -Include __pycache__ -Recurse -Force | Remove-Item -Recurse -Force",
             "python -m venv venv",
-            "venv\Scripts\activate",
+            "venv\\Scripts\\activate",
             "django-admin startproject config .",
             "python manage.py startapp usuarios apps/usuarios",
             "python manage.py startapp productos apps/productos",
