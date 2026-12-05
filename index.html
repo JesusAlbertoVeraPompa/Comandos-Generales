@@ -1,128 +1,189 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Comandos</title>
-    <link rel="icon" type="image/svg+xml" href="icono.png" />
-  </head>
 
-  <body>
-    <div class="min-h-screen flex flex-col bg-black">
-      <div class="grid grid-cols-1 md:grid-cols-3" id="contenedor"></div>
-    </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Comandos</title>
+  <link rel="icon" type="image/svg+xml" href="icono.png" />
+</head>
 
-    <script>
-      // 📦 DATA (ESCALABLE)
-      const comandos = {
-        Git: {
-          icono:
-            "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-          lista: [
-            "git log -1",
-            "git init",
-            "git add .",
-            'git commit -m \"message commit\"',
-            "git branch -M main",
-            "git remote add origin https://github.com/usuario/repositorio.git",
-            "git push -u origin main",
-          ],
-        },
-        React: {
-          icono: "react.png",
-          lista: [
-            "npm create vite@latest -- --template ",
-            "npm install",
-            "npm install react-router-dom",
-            "npm install @reduxjs/toolkit react-redux",
-            "npm install axios",
-            "npm install -D tailwindcss@3 postcss autoprefixer",
-            "npx tailwindcss init -p",
-            "npm i @material-tailwind/react",
-            "npm install lucide-react",
-            `const withMT = require("@material-tailwind/react/utils/withMT");
+<body>
+  <div class="min-h-screen flex flex-col bg-black">
+    <div class="grid grid-cols-1 md:grid-cols-3" id="contenedor"></div>
+  </div>
 
-                module.exports = withMT({
-                darkMode: "class",
-                content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
-                theme: {
-                    extend: {},
-                },
-                plugins: [],
-                });`,
-            `@tailwind base;
-            @tailwind components;
-            @tailwind utilities;
-            `,
-            "npm run dev -- --host",
-            "npm run build",
-          ],
-        },
-        ReactNativeCLI: {
-          icono: "react-native.png",
-          lista: [
-            "npx @react-native-community/cli@15 init NombreProyecto --version 0.76.5",
-            "npx react-native doctor",
-            "npx react-native run-android",
-            "npx react-native start",
-            "npx react-native start --reset-cache",
-            "npx react-native run-android --no-packager",
-            "Remove-Item -Recurse -Force node_modules",
-            "Remove-Item -Force package-lock.json",
-            'Remove-Item -Recurse -Force android/app/.cxx',
-            "Remove-Item -Recurse -Force android/app/build",
-            "Remove-Item -Recurse -Force android/.gradle",
-            "npm cache clean --force",
-            "npm install",
-            "cd android",
-            "./gradlew.bat clean",
-            "./gradlew.bat assembleRelease",
-          ],
-        },
-        Django: {
-          icono: "django.png",
-          lista: [
-            "Get-ChildItem -Path . -Include __pycache__ -Recurse -Force | Remove-Item -Recurse -Force",
-            "python -m venv venv",
-            "venv\\Scripts\\activate",
-            "django-admin startproject config .",
-            "python manage.py startapp usuarios apps/usuarios",
-            "python manage.py startapp productos apps/productos",
-            "python manage.py check",
-            "python manage.py makemigrations",
-            "python manage.py migrate",
-            "python manage.py collectstatic",
-            "python manage.py runserver",
-          ],
-        },
-      };
+  <script>
+    // 📦 DATA (ESCALABLE)
+    const comandos = {
+      Git: {
+        icono:
+          "git.jpg",
+        lista: [
+          "git log -1",
+          "git init",
+          "git add .",
+          'git commit -m \"message commit\"',
+          "git branch -M main",
+          "git remote add origin https://github.com/usuario/repositorio.git",
+          "git push -u origin main",
+        ],
+      },
+      React: {
+        icono: "react.png",
+        lista: [
+          "npm create vite@latest -- --template ",
+          "npm install",
+          "npm install react-router-dom",
+          "npm install @reduxjs/toolkit react-redux",
+          "npm install axios",
+          "npm install -D tailwindcss@3 postcss autoprefixer",
+          "npx tailwindcss init -p",
+          "npm i @material-tailwind/react",
+          "npm install lucide-react",
+          `const withMT = require("@material-tailwind/react/utils/withMT");
 
-      const contenedor = document.getElementById("contenedor");
+module.exports = withMT({
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+});`,
+          `@tailwind base;
+@tailwind components;
+@tailwind utilities;`,
+          "npm run dev -- --host",
+          "npm run build",
+        ],
+      },
+      ReactNativeCLI: {
+        icono: "react-native.png",
+        lista: [
+          "npx @react-native-community/cli@15 init NombreProyecto --version 0.76.5",
+          "npx react-native doctor",
+          "npx react-native run-android",
+          "npx react-native start",
+          "npx react-native start --reset-cache",
+          "npx react-native run-android --no-packager",
+          "Remove-Item -Recurse -Force node_modules",
+          "Remove-Item -Force package-lock.json",
+          'Remove-Item -Recurse -Force android/app/.cxx',
+          "Remove-Item -Recurse -Force android/app/build",
+          "Remove-Item -Recurse -Force android/.gradle",
+          "npm cache clean --force",
+          "npm install",
+          "cd android",
+          "./gradlew.bat clean",
+          "./gradlew.bat assembleRelease",
+        ],
+      },
+      Django: {
+        icono: "django.png",
+        lista: [
+          "Get-ChildItem -Path . -Include __pycache__ -Recurse -Force | Remove-Item -Recurse -Force",
+          "python -m venv venv",
+          "venv\\Scripts\\activate",
+          "django-admin startproject config .",
+          "python manage.py startapp usuarios apps/usuarios",
+          "python manage.py startapp productos apps/productos",
+          "python manage.py check",
+          "python manage.py makemigrations",
+          "python manage.py migrate",
+          "python manage.py collectstatic",
+          "python manage.py runserver",
+        ],
+      },
+      Ubuntu: {
+        icono: "ubuntu.jpg",
+        lista: [
+          "sudo apt update && sudo apt full-upgrade -y",
+          "sudo timedatectl set-timezone America/Bogota",
+          "sudo apt install -y ca-certificates curl openssl unattended-upgrades",
+          "sudo reboot",
+          "sudo apt install nano",
+          "mkdir docker && cd docker",
+          "mkdir n8n && cd n8n",
+          "nano docker-compose.yml",
+          "sudo install -m 0755 -d /etc/apt/keyrings",
+          "sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc",
+          "sudo chmod a+r /etc/apt/keyrings/docker.asc",
+          [
+            "echo \\",
+            "  \"deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \\",
+            "  $(. /etc/os-release && echo \"${UBUNTU_CODENAME:-$VERSION_CODENAME}\") stable\" | \\",
+            "  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null",
+          ].join("\n"),
+          "sudo apt update",
+          "sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin",
+          "sudo systemctl enable --now docker",
+          "sudo docker --version",
+          "sudo docker compose version",
+          "ls -l",
+          "sudo docker compose up -d",
+          "sudo docker ps",
+          "sudo docker compose logs -f",
+          "sudo shutdown -h now",
+          "ssh -p 2222 n8nserver@localhost",
+        ],
+      },
+            n8n: {
+        icono: "ubuntu.jpg",
+        lista: [
+`services:
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_HOST=0.0.0.0
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - WEBHOOK_URL=http://localhost:5678
+      - GENERIC_TIMEZONE=America/Bogota
+      - CO=America/Bogota
+      - NODE_ENV=production
+      - N8N_SECURE_COOKIE=true
+      - N8N_RUNNERS_ENABLED=true
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./local-files:/files
 
-      // 🎨 RENDER DINÁMICO
-      Object.keys(comandos).forEach((categoria) => {
-        const data = comandos[categoria];
+volumes:
+  n8n_data:`,
+        ],
+      },
+    };
 
-        const card = document.createElement("div");
-        card.className =
-          "text-white  bg-zinc-800/50 p-2 m-1 rounded-md bg-blue-500 shadow-lg shadow-blue-500/50 inset-shadow-sm inset-shadow-blue-500";
+    const contenedor = document.getElementById("contenedor");
 
-        card.innerHTML = `
+    // 🎨 RENDER DINÁMICO
+    Object.keys(comandos).forEach((categoria) => {
+      const data = comandos[categoria];
+
+      const card = document.createElement("div");
+      card.className =
+        "text-white  bg-zinc-800/50 p-2 m-1 rounded-md bg-blue-500 shadow-lg shadow-blue-500/50 inset-shadow-sm inset-shadow-blue-500";
+
+      card.innerHTML = `
           <div class="flex justify-between items-center p-2">
             <h2 class="font-bold text-lg">${categoria}</h2>
             <img src="${data.icono}" class="w-[40px]" alt="${categoria}">
           </div>
         `;
 
-        data.lista.forEach((cmd) => {
-          const item = document.createElement("div");
-          item.className =
-            "flex m-1 p-2 bg-zinc-800 justify-between items-center rounded-md";
+      data.lista.forEach((cmd) => {
+        const item = document.createElement("div");
+        item.className =
+          "flex m-1 p-2 bg-zinc-800 justify-between items-center rounded-md";
 
-          item.innerHTML = `
-            <p class="text-sm">${cmd}</p>
-            <button class="btnCopiar" style="cursor:pointer; border:none; background:none;">
+        item.innerHTML = `
+            <p class="text-sm whitespace-pre-wrap break-all min-w-0"></p>
+            <button class="btnCopiar shrink-0" style="cursor:pointer; border:none; background:none;">
               <svg width="24" height="24" fill="white" viewBox="0 0 24 24">
                 <path d="M16 1H4c-1.1 0-2 .9-2 2v12h2V3h12V1zm3 4H8c-1.1 
                 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 
@@ -132,42 +193,45 @@
             </button>
           `;
 
-          card.appendChild(item);
-        });
+        item.querySelector("p").textContent = cmd;
 
-        contenedor.appendChild(card);
+        card.appendChild(item);
       });
 
-      // ⚡ COPY + CAMBIO DE ICONO
-      document.addEventListener("click", function (e) {
-        if (e.target.closest(".btnCopiar")) {
-          const boton = e.target.closest(".btnCopiar");
-          const contenedorItem = boton.parentElement;
-          const texto = contenedorItem.querySelector("p").innerText;
-          const icono = boton.querySelector("svg");
+      contenedor.appendChild(card);
+    });
 
-          navigator.clipboard
-            .writeText(texto)
-            .then(() => {
-              icono.innerHTML = `
+    // ⚡ COPY + CAMBIO DE ICONO
+    document.addEventListener("click", function (e) {
+      if (e.target.closest(".btnCopiar")) {
+        const boton = e.target.closest(".btnCopiar");
+        const contenedorItem = boton.parentElement;
+        const texto = contenedorItem.querySelector("p").textContent;
+        const icono = boton.querySelector("svg");
+
+        navigator.clipboard
+          .writeText(texto)
+          .then(() => {
+            icono.innerHTML = `
               <path fill="lime" d="M9 16.2l-3.5-3.5L4 
               14.2l5 5 12-12-1.5-1.5z"/>
             `;
 
-              setTimeout(() => {
-                icono.innerHTML = `
+            setTimeout(() => {
+              icono.innerHTML = `
                 <path d="M16 1H4c-1.1 0-2 .9-2 2v12h2V3h12V1zm3 4H8c-1.1 
                 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 
                 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 
                 16H8V7h11v14z"/>
               `;
-              }, 2000);
-            })
-            .catch((err) => {
-              console.error("Error al copiar: ", err);
-            });
-        }
-      });
-    </script>
-  </body>
+            }, 2000);
+          })
+          .catch((err) => {
+            console.error("Error al copiar: ", err);
+          });
+      }
+    });
+  </script>
+</body>
+
 </html>
